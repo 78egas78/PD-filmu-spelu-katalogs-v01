@@ -1,1 +1,19 @@
-# PD-filmu-spelu-katalogs-v01
+# Filmu un spēļu katalogs (v0.1)
+
+Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
+
+## Autors un variants
+- **Autors:** TODO (ieraksti savu vārdu, uzvārdu un klasi)
+- **Izvēlētais variants:** TODO (A - rich / B - tkinter)
+
+## Plānotie uzlabojumi
+- TODO: pievieno savas 2–3 plānotās funkcijas.
+
+## Kā palaist?
+TODO: pievieno īsu lietotāja ceļvedi.
+
+## MI rīku izmantošana
+TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
+
+## Licence
+Nav norādīta.
