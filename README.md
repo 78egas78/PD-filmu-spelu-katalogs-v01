@@ -7,7 +7,8 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 - **Izvēlētais variants:** B-tkinter
 
 ## Plānotie uzlabojumi
-- TODO: pievieno savas 2–3 plānotās funkcijas.
+- 1   Izveidot jaunu funkciju 'meklet_katalogaa()', kas atradīs atbilstošo vienību
+- 2   Iveidot jaunu finkciju 'dzest_ierakstu()', kas dzēsīs atbilstošo vienību
 
 ## Kā palaist?
 TODO: pievieno īsu lietotāja ceļvedi.
