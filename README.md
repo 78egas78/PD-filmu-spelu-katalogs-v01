@@ -1,10 +1,11 @@
 # Filmu un spēļu katalogs (v0.1)
 
 Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
+Galvenā repozitorija
 
 ## Autors un variants
-- **Autors:** TODO (ieraksti savu vārdu, uzvārdu un klasi)
-- **Izvēlētais variants:** TODO (A - rich / B - tkinter)
+- **Autors: Oto Jauja**
+- **Izvēlētais variants: Abi**
 
 ## Plānotie uzlabojumi
 - TODO: pievieno savas 2–3 plānotās funkcijas.
