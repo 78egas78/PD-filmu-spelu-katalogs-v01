@@ -86,3 +86,5 @@ tk.Button(logs, text="Pievienot", command=pievienot_ierakstu).grid(row=7, column
 
 atjaunot_sarakstu()
 logs.mainloop()
+
+#smeg
